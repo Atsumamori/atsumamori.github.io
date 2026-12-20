@@ -27,6 +27,6 @@
 		{% endcase %}
 
 		{{ label }}
-		<a href="/shiny/{% if lang_code != 'en' %}{{ lang_code }}/{% endif %}#{{ shiny.Compte }}"><img src="/assets/images/minis/mini_{{ shiny['Numéro'] }}{%- if shiny.Forme && shiny.Forme != 'Rouge' -%}_{{ forme | downcase }}{%- endif -%}.png"/></a>
+		<a href="/shiny/{% if lang_code != 'en' %}{{ lang_code }}/{% endif %}#{{ shiny.Compte }}"><img src="/assets/images/minis/mini_{{ shiny['Numéro'] }}{%- if shiny.Forme %}{%- if shiny.Forme != 'Rouge' -%}_{{ forme | downcase }}{%- endif -%}{%- endif -%}.png"/></a>
 	{% endfor %}
 </P>
